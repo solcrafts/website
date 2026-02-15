@@ -70,6 +70,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: relative;
+  z-index: 120;
 }
 
 .brand {
@@ -109,29 +111,112 @@
   gap: 0.7rem;
 }
 
+.lang-switch-wrap {
+  position: relative;
+  z-index: 140;
+}
+
 .lang-switch {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.06);
-  color: #e6f4ff;
+  gap: 0.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(165deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03)),
+    radial-gradient(circle at 12% 0%, rgba(34, 211, 238, 0.16), transparent 45%);
+  color: #e9f7ff;
   border-radius: 999px;
-  padding: 0.36rem 0.64rem;
-  font-size: 0.8rem;
-}
-
-.lang-switch select {
-  border: none;
-  background: transparent;
-  color: #e6f4ff;
-  font-size: 0.8rem;
-  outline: none;
+  padding: 0.3rem 0.5rem;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.18),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.24),
+    0 8px 20px rgba(3, 10, 22, 0.32);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
   cursor: pointer;
+  min-width: 9.6rem;
+  justify-content: space-between;
 }
 
-.lang-switch select option {
-  color: #0b1220;
+.lang-switch:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.2),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.3),
+    0 10px 22px rgba(34, 211, 238, 0.22);
+  transform: translateY(-1px);
+}
+
+.lang-switch:focus-within {
+  border-color: rgba(34, 211, 238, 0.65);
+  box-shadow:
+    0 0 0 2px rgba(34, 211, 238, 0.22),
+    inset 1px 1px 0 rgba(255, 255, 255, 0.2),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.3);
+}
+
+.lang-current {
+  flex: 1;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.lang-arrow {
+  opacity: 0.85;
+  transition: transform 180ms ease;
+}
+
+.lang-arrow.open {
+  transform: rotate(180deg);
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  width: 100%;
+  min-width: 10.8rem;
+  border-radius: 14px;
+  padding: 0.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(165deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04)),
+    radial-gradient(circle at top left, rgba(34, 211, 238, 0.2), transparent 45%),
+    rgba(8, 16, 30, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.14),
+    0 16px 34px rgba(2, 9, 18, 0.45);
+  z-index: 220;
+}
+
+.lang-option {
+  width: 100%;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #d7eafd;
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+  text-align: left;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.lang-option:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.lang-option.active {
+  color: #d8fbff;
+  border-color: rgba(34, 211, 238, 0.45);
+  background:
+    linear-gradient(130deg, rgba(34, 211, 238, 0.2), rgba(34, 211, 238, 0.08)),
+    rgba(255, 255, 255, 0.04);
 }
 
 .nav-actions a {

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
   Bot,
@@ -7,6 +7,7 @@ import {
   Github,
   Globe2,
   Languages,
+  ChevronDown,
   Layers3,
   Rocket,
   ScanSearch,
@@ -382,7 +383,20 @@ const LANG_LABELS: Record<Locale, string> = {
 
 function App() {
   const [locale, setLocale] = useState<Locale>("en");
+  const [isLangOpen, setIsLangOpen] = useState(false);
+  const langRef = useRef<HTMLDivElement | null>(null);
   const t = useMemo(() => COPY[locale], [locale]);
+
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (!langRef.current) return;
+      if (!langRef.current.contains(event.target as Node)) {
+        setIsLangOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   return (
     <div className="site-shell">
@@ -403,15 +417,37 @@ function App() {
             <a href="#thesis">{t.nav.thesis}</a>
             <a href="#roadmap">{t.nav.roadmap}</a>
           </nav>
-          <div className="lang-switch">
-            <Languages size={15} />
-            <select value={locale} onChange={(e) => setLocale(e.target.value as Locale)} aria-label="Language">
-              {(Object.keys(LANG_LABELS) as Locale[]).map((lang) => (
-                <option key={lang} value={lang}>
-                  {LANG_LABELS[lang]}
-                </option>
-              ))}
-            </select>
+          <div className="lang-switch-wrap" ref={langRef}>
+            <button
+              type="button"
+              className="lang-switch"
+              aria-haspopup="listbox"
+              aria-expanded={isLangOpen}
+              onClick={() => setIsLangOpen((prev) => !prev)}
+            >
+              <Languages size={15} />
+              <span className="lang-current">{LANG_LABELS[locale]}</span>
+              <ChevronDown size={14} className={isLangOpen ? "lang-arrow open" : "lang-arrow"} />
+            </button>
+            {isLangOpen && (
+              <div className="lang-dropdown" role="listbox" aria-label="Language">
+                {(Object.keys(LANG_LABELS) as Locale[]).map((lang) => (
+                  <button
+                    key={lang}
+                    type="button"
+                    role="option"
+                    aria-selected={locale === lang}
+                    className={locale === lang ? "lang-option active" : "lang-option"}
+                    onClick={() => {
+                      setLocale(lang);
+                      setIsLangOpen(false);
+                    }}
+                  >
+                    {LANG_LABELS[lang]}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </header>
