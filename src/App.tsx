@@ -96,7 +96,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Launch project token to Pump.fun in one flow.",
           "Load skill.fun and use PUMPCLAW for agent-think + agent-launch execution.",
         ],
-        primaryCta: { label: "Enter SOLABS", href: "../solcraft/" },
+        primaryCta: { label: "Enter SOLABS", href: "https://labs.solcraft.top/" },
         secondaryCta: { label: "GitHub Org", href: "https://github.com/solcrafts" },
       },
       {
@@ -109,7 +109,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Agent can browse Pump token lists and execute strategy-based meme trades.",
           "Human risk policy + continuous agent execution.",
         ],
-        primaryCta: { label: "Join AGIPOCKET", href: "https://t.me/aisolcraft" },
+        primaryCta: { label: "Join AGIPOCKET", href: "https://wallet.solcraft.top/" },
         secondaryCta: { label: "Follow Updates", href: "https://x.com/aisolcraft" },
       },
       {
@@ -122,7 +122,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Composable launch infra for Pump.fun ecosystem.",
           "Connected with SOLABS + AGIPOCKET for complete Agent-Onchain loop.",
         ],
-        primaryCta: { label: "Explore PUMPCLAW", href: "https://x.com/aisolcraft" },
+        primaryCta: { label: "Explore PUMPCLAW", href: "https://launch.solcraft.top/" },
         secondaryCta: { label: "Join Telegram", href: "https://t.me/aisolcraft" },
       },
     ],
@@ -174,7 +174,7 @@ const COPY: Record<Locale, CopySchema> = {
           "一键 launch 项目代币至 Pump.fun。",
           "可加载 skill.fun，借助 PUMPCLAW 实现 Agent 思考与发币。",
         ],
-        primaryCta: { label: "进入 SOLABS", href: "../solcraft/" },
+        primaryCta: { label: "进入 SOLABS", href: "https://labs.solcraft.top/" },
         secondaryCta: { label: "查看 GitHub 组织", href: "https://github.com/solcrafts" },
       },
       {
@@ -187,7 +187,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Agent 可自主浏览 Pump 代币列表并执行策略交易。",
           "适用于“人类风控 + Agent 持续执行”模式。",
         ],
-        primaryCta: { label: "加入 AGIPOCKET", href: "https://t.me/aisolcraft" },
+        primaryCta: { label: "加入 AGIPOCKET", href: "https://wallet.solcraft.top/" },
         secondaryCta: { label: "关注动态", href: "https://x.com/aisolcraft" },
       },
       {
@@ -200,7 +200,7 @@ const COPY: Record<Locale, CopySchema> = {
           "可组合的 Pump.fun Agent 基础设施。",
           "与 SOLABS、AGIPOCKET 联动形成完整闭环。",
         ],
-        primaryCta: { label: "了解 PUMPCLAW", href: "https://x.com/aisolcraft" },
+        primaryCta: { label: "了解 PUMPCLAW", href: "https://launch.solcraft.top/" },
         secondaryCta: { label: "加入 Telegram", href: "https://t.me/aisolcraft" },
       },
     ],
@@ -252,7 +252,7 @@ const COPY: Record<Locale, CopySchema> = {
           "一鍵 launch 專案代幣到 Pump.fun。",
           "可載入 skill.fun 並透過 PUMPCLAW 實現 Agent 思考與發幣。",
         ],
-        primaryCta: { label: "進入 SOLABS", href: "../solcraft/" },
+        primaryCta: { label: "進入 SOLABS", href: "https://labs.solcraft.top/" },
         secondaryCta: { label: "查看 GitHub 組織", href: "https://github.com/solcrafts" },
       },
       {
@@ -265,7 +265,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Agent 可自主瀏覽 Pump 代幣列表並執行策略交易。",
           "適用於「人類風控 + Agent 持續執行」模式。",
         ],
-        primaryCta: { label: "加入 AGIPOCKET", href: "https://t.me/aisolcraft" },
+        primaryCta: { label: "加入 AGIPOCKET", href: "https://wallet.solcraft.top/" },
         secondaryCta: { label: "追蹤動態", href: "https://x.com/aisolcraft" },
       },
       {
@@ -278,7 +278,7 @@ const COPY: Record<Locale, CopySchema> = {
           "可組合的 Pump.fun Agent 基礎設施。",
           "與 SOLABS、AGIPOCKET 串接形成完整閉環。",
         ],
-        primaryCta: { label: "了解 PUMPCLAW", href: "https://x.com/aisolcraft" },
+        primaryCta: { label: "了解 PUMPCLAW", href: "https://launch.solcraft.top/" },
         secondaryCta: { label: "加入 Telegram", href: "https://t.me/aisolcraft" },
       },
     ],
@@ -330,7 +330,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Pump.fun へワンクリック launch。",
           "skill.fun と PUMPCLAW 連携で Agent 思考 + 発行を実現。",
         ],
-        primaryCta: { label: "SOLABS へ", href: "../solcraft/" },
+        primaryCta: { label: "SOLABS へ", href: "https://labs.solcraft.top/" },
         secondaryCta: { label: "GitHub 組織", href: "https://github.com/solcrafts" },
       },
       {
@@ -343,7 +343,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Pump 一覧探索と戦略的 meme 取引を自動化。",
           "人間のリスク管理 + Agent の継続実行。",
         ],
-        primaryCta: { label: "AGIPOCKET 参加", href: "https://t.me/aisolcraft" },
+        primaryCta: { label: "AGIPOCKET 参加", href: "https://wallet.solcraft.top/" },
         secondaryCta: { label: "最新情報", href: "https://x.com/aisolcraft" },
       },
       {
@@ -356,7 +356,7 @@ const COPY: Record<Locale, CopySchema> = {
           "Pump.fun 向けの組み合わせ可能な発行インフラ。",
           "SOLABS + AGIPOCKET と連携し完全ループ化。",
         ],
-        primaryCta: { label: "PUMPCLAW を見る", href: "https://x.com/aisolcraft" },
+        primaryCta: { label: "PUMPCLAW を見る", href: "https://launch.solcraft.top/" },
         secondaryCta: { label: "Telegram 参加", href: "https://t.me/aisolcraft" },
       },
     ],
@@ -417,6 +417,10 @@ function App() {
             <a href="#thesis">{t.nav.thesis}</a>
             <a href="#roadmap">{t.nav.roadmap}</a>
           </nav>
+          <a className="agent-entry" href="/skill.md" target="_blank" rel="noreferrer">
+            <Bot size={15} />
+            I am agent
+          </a>
           <div className="lang-switch-wrap" ref={langRef}>
             <button
               type="button"
@@ -462,8 +466,11 @@ function App() {
             <h1>{t.hero.title}</h1>
             <p className="hero-text">{t.hero.text}</p>
             <div className="hero-actions">
-              <a className="btn btn-primary" href="../solcraft/">
+              <a className="btn btn-primary" href="https://labs.solcraft.top/">
                 {t.hero.primary} <ArrowRight size={16} />
+              </a>
+              <a className="btn btn-agent" href="/skill.md" target="_blank" rel="noreferrer">
+                I am agent <Bot size={16} />
               </a>
               <a className="btn btn-secondary" href="https://t.me/aisolcraft" target="_blank" rel="noreferrer">
                 {t.hero.secondary} <Send size={16} />
@@ -556,7 +563,7 @@ function App() {
           <h2>{t.cta.title}</h2>
           <p>{t.cta.text}</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href="../solcraft/">
+            <a className="btn btn-primary" href="https://labs.solcraft.top/">
               {t.cta.primary}
             </a>
             <a className="btn btn-secondary" href="https://github.com/solcrafts" target="_blank" rel="noreferrer">
